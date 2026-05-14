@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đào tạo AI Viettel - Hướng dẫn tạo Slide cơ bản & nâng cao</title>
+    <meta name="description" content="Chương trình đào tạo nội bộ VTNet: Hướng dẫn sử dụng AI tối ưu hiệu suất thiết kế Slide và Landing Page.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (via CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Montserrat', sans-serif; color: #1A1A1A; }
+        .bg-viettel-red { background-color: #EE0033; }
+        .text-viettel-red { color: #EE0033; }
+        .border-viettel-red { border-color: #EE0033; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+        }
+        .scroll-reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- SECTION 01: NAVIGATION BAR -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-viettel-red text-white p-1 font-bold rounded">VTNet</div>
+                    <span class="font-bold text-xl tracking-tight">VIETTEL</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm uppercase">
+                    <a href="#info" class="hover:text-viettel-red transition">Thông tin</a>
+                    <a href="#content" class="hover:text-viettel-red transition">Nội dung</a>
+                    <a href="#logistics" class="hover:text-viettel-red transition">Lịch trình</a>
+                </div>
+                <a href="#register" class="bg-viettel-red text-white px-6 py-2 rounded-full font-semibold hover:bg-red-700 transition duration-300 shadow-lg">
+                    Đăng ký ngay
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 02: HERO SECTION -->
+    <section class="pt-32 pb-20 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <span class="inline-block px-3 py-1 mb-4 text-xs font-bold tracking-widest text-viettel-red bg-red-50 rounded-full uppercase">
+                    Chương trình Đào tạo Nội bộ dành cho CBCNV
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    HƯỚNG DẪN TẠO SLIDE BẰNG <span class="text-viettel-red">AI</span> CƠ BẢN VÀ NÂNG CAO
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                    Trang bị kỹ năng sử dụng công cụ AI đột phá để thiết kế slide chuyên nghiệp, chuẩn nhận diện và tối ưu 80% hiệu suất làm việc hàng ngày.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#register" class="text-center bg-viettel-red text-white px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-xl">
+                        Bắt đầu ngay hôm nay
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="relative z-10 w-full animate-pulse">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" alt="AI Technology" class="rounded-2xl shadow-2xl border-4 border-white">
+                </div>
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-red-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 03: KEY BENEFITS -->
+    <section id="info" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold uppercase tracking-tight">Lợi ích cốt lõi</h2>
+                <div class="h-1 w-20 bg-viettel-red mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group scroll-reveal">
+                    <i data-lucide="award" class="w-12 h-12 text-viettel-red mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Chuẩn hóa KNL</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Hoàn thiện Khung năng lực theo yêu cầu Tập đoàn và nhận chứng nhận hoàn thành khóa học chính thức.</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group scroll-reveal">
+                    <i data-lucide="cpu" class="w-12 h-12 text-viettel-red mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Làm chủ Công nghệ</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Sử dụng thành thạo Claude, Gemini, Canva và các công cụ AI hỗ trợ tư duy hình ảnh hiện đại nhất.</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-2xl hover:shadow-xl transition group scroll-reveal">
+                    <i data-lucide="zap" class="w-12 h-12 text-viettel-red mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Tối ưu Hiệu suất</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Rút ngắn thời gian tạo báo cáo, công văn và thiết kế Landing Page thực chiến ngay tại lớp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 04: COURSE CONTENT -->
+    <section id="content" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 uppercase">Nội dung chương trình</h2>
+            <div class="space-y-4">
+                <!-- Part 1 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-50 transition">
+                        <span class="text-lg font-bold">Phần 1: Kỹ năng AI Cơ bản</span>
+                        <i data-lucide="chevron-down" class="text-gray-400"></i>
+                    </button>
+                    <div class="px-6 pb-6 text-gray-600 space-y-2 border-t border-gray-50 pt-4">
+                        <p>• Tư duy sử dụng Prompt chuẩn (Frameworks).</p>
+                        <p>• Tối ưu cấu trúc tài liệu & Slide báo cáo.</p>
+                        <p>• Nhận diện thương hiệu Viettel trong thiết kế.</p>
+                    </div>
+                </div>
+                <!-- Part 2 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-50 transition border-l-4 border-viettel-red">
+                        <span class="text-lg font-bold">Phần 2: Ứng dụng Nâng cao</span>
+                        <i data-lucide="chevron-up" class="text-viettel-red"></i>
+                    </button>
+                    <div class="px-6 pb-6 text-gray-600 space-y-2 border-t border-gray-50 pt-4">
+                        <p>• Kỹ năng khai thác Claude chuyên sâu cho dữ liệu lớn.</p>
+                        <p>• Thực hành thiết kế Landing Page thực tế.</p>
+                        <p>• Tự động hóa quy trình làm việc với trợ lý AI.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 05: LOGISTICS -->
+    <section id="logistics" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-12 uppercase">Thông tin khóa học</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-8 bg-white border-2 border-gray-50 rounded-2xl shadow-sm">
+                    <i data-lucide="calendar" class="w-10 h-10 text-viettel-red mx-auto mb-4"></i>
+                    <h4 class="font-bold mb-2">Thời gian</h4>
+                    <p class="text-gray-600">08:00 – 12:00<br>Thứ Sáu 05/06/2026</p>
+                </div>
+                <div class="p-8 bg-viettel-red text-white rounded-2xl shadow-xl transform scale-105">
+                    <i data-lucide="map-pin" class="w-10 h-10 text-white mx-auto mb-4"></i>
+                    <h4 class="font-bold mb-2">Địa điểm</h4>
+                    <p class="opacity-90">Tầng G – Tòa nhà Thái Bình<br>(Kết hợp Online qua Zoom)</p>
+                </div>
+                <div class="p-8 bg-white border-2 border-gray-50 rounded-2xl shadow-sm">
+                    <i data-lucide="monitor" class="w-10 h-10 text-viettel-red mx-auto mb-4"></i>
+                    <h4 class="font-bold mb-2">Yêu cầu</h4>
+                    <p class="text-gray-600">Mang Laptop cá nhân<br>Sẵn sàng tài khoản AI</p>
+                </div>
+            </div>
+            <div class="mt-12 p-6 bg-gray-50 rounded-lg inline-block">
+                <p class="font-semibold text-gray-700 italic text-lg">Giảng viên: Đ/c Phạm Hồng Hạnh</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 07: FINAL CTA -->
+    <section id="register" class="py-20 bg-viettel-red relative overflow-hidden text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-4xl font-bold mb-6">Sẵn sàng làm chủ AI và bứt phá hiệu suất?</h2>
+            <p class="text-xl mb-8 opacity-90">Đừng bỏ lỡ cơ hội nâng tầm kỹ năng số cùng chuyên gia.</p>
+            <div class="bg-white/10 backdrop-blur-md p-4 rounded-lg mb-8 inline-block border border-white/20">
+                <p class="font-bold text-yellow-300 text-lg uppercase tracking-wider">Hạn cuối đăng ký: 03/06/2026</p>
+            </div>
+            <br>
+            <a href="#" class="inline-block bg-white text-viettel-red px-10 py-4 rounded-full font-bold text-xl hover:bg-gray-100 transition shadow-2xl">
+                ĐIỀN FORM ĐĂNG KÝ NGAY
+            </a>
+        </div>
+        <!-- Abstract Background Shapes -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-32 h-32 border-8 border-white rounded-full"></div>
+            <div class="absolute bottom-10 right-10 w-48 h-48 border-4 border-white rounded-xl rotate-12"></div>
+        </div>
+    </section>
+
+    <!-- SECTION 08: FOOTER -->
+    <footer class="py-12 bg-gray-900 text-gray-400 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <p class="font-bold text-white mb-2 uppercase">Liên hệ hỗ trợ</p>
+                <p>Đ/c Nguyễn Thị Long – Phòng Nhân sự</p>
+            </div>
+            <div class="text-right flex flex-col md:items-end">
+                <p class="mb-1 text-sm"><i data-lucide="phone" class="inline w-4 h-4 mr-2"></i>0989 208 017</p>
+                <p class="text-sm"><i data-lucide="mail" class="inline w-4 h-4 mr-2"></i>dphh@viettel.com.vn</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-xs">
+            &copy; 2026 VIETTEL NETWORK. Tất cả quyền được bảo lưu.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Simple Scroll Reveal Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
